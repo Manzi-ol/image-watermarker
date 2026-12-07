@@ -68,3 +68,12 @@ python watermarker.py --folder ./photos --text "© Manzi 2026" \
 ---
 
 *Part of [Manzi's 100 GitHub Projects Roadmap](https://github.com/Manzi-ol) · Project #22*
+
+## Install
+
+```bash
+pip install manzi-image-watermarker
+image-watermarker --help
+```
+
+Prebuilt wheels and sdists are attached to every GitHub Release. `publish.yml` ships the package to PyPI via Trusted Publishing (no API token).

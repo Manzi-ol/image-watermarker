@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "manzi-image-watermarker"
+version = "0.1.0"
+description = "Add professional text or logo watermarks to single images or entire folders — powered by Pillow."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Manzi Olivier", email = "manzi.dior@gmail.com" }]
+keywords = ["cli", "python", "manzi-olivier"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Environment :: Console",
+  "Operating System :: OS Independent",
+]
+dependencies = ["Pillow>=10.0.0"]
+
+[project.scripts]
+image-watermarker = "watermarker:main"
+
+[project.urls]
+Homepage = "https://github.com/Manzi-ol/image-watermarker"
+Releases = "https://github.com/Manzi-ol/image-watermarker/releases"
+
+[tool.setuptools]
+py-modules = ["watermarker"]
